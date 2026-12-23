@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Captle Cafe | کافه کپتل</title>
+
+    <meta name="description" content="کافه کپتل؛ تجربه‌ای متفاوت از قهوه، طعم و آرامش">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="#home" class="logo">
+        <span class="logo-icon">
+            <i class="fa-solid fa-mug-hot"></i>
+        </span>
+        <span>CAPITAL <b>CAFE</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav" id="nav">
+        <a href="#home">خانه</a>
+        <a href="#about">داستان ما</a>
+        <a href="#menu">منوی کافه</a>
+        <a href="#gallery">گالری</a>
+        <a href="#contact">ارتباط با ما</a>
+    </nav>
+
+    <a href="#menu" class="header-btn">
+        مشاهده منو
+        <i class="fa-solid fa-arrow-left"></i>
+    </a>
+
+</header>
+
+
+<main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-bg"></div>
+
+        <div class="hero-content reveal">
+
+            <span class="eyebrow">
+                <i class="fa-solid fa-sparkles"></i>
+                طعم لحظه‌های خاص
+            </span>
+
+            <h1>
+                هر فنجان،
+                <span>یک داستان تازه</span>
+            </h1>
+
+            <p>
+                به <span>CAPITAL</span>  خوش اومدی جایی برای فرار از شلوغی روزمره،
+                لذت بردن از عطر قهوه و ساختن خاطره‌های قشنگ.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#menu" class="primary-btn">
+                    کشف منوی ما
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+                <a href="#about" class="text-btn">
+                    بیشتر درباره ما
+                    <i class="fa-solid fa-circle-play"></i>
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>۱۰۰٪</strong>
+                    <span>تازگی و کیفیت</span>
+                </div>
+
+                <div>
+                    <strong>+۲۰</strong>
+                    <span>نوشیدنی متنوع</span>
+                </div>
+
+                <div>
+                    <strong>هر روز</strong>
+                    <span>با عشق کنار شما</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image reveal">
+
+            <div class="image-glow"></div>
+
+            <img src="image/hero.jpg" alt="قهوه تازه کافه کپتل">
+
+            <div class="floating-card">
+
+                <span class="floating-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </span>
+
+                <div>
+                    <strong>لحظه‌ای برای خودت</strong>
+                    <small>با یک فنجان قهوه تازه</small>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">CAPTLE</div>
+
+    </section>
+
+
+
+    <section class="features">
+
+        <div class="feature reveal">
+            <span><i class="fa-solid fa-mug-hot"></i></span>
+            <div>
+                <h3>قهوه تازه</h3>
+                <p>عطر و طعم واقعی دانه‌های قهوه</p>
+            </div>
+        </div>
+
+        <div class="feature reveal">
+            <span><i class="fa-solid fa-leaf"></i></span>
+            <div>
+                <h3>مواد اولیه باکیفیت</h3>
+                <p>انتخاب بهترین‌ها برای شما</p>
+            </div>
+        </div>
+
+        <div class="feature reveal">
+            <span><i class="fa-solid fa-couch"></i></span>
+            <div>
+                <h3>فضای دلنشین</h3>
+                <p>جایی برای آرامش و معاشرت</p>
+            </div>
+        </div>
+
+        <div class="feature reveal">
+            <span><i class="fa-solid fa-star"></i></span>
+            <div>
+                <h3>تجربه متفاوت</h3>
+                <p>جزئیاتی که فراموش نمی‌شن</p>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <section class="menu-section section" id="menu">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">انتخاب‌های محبوب</span>
+
+            <h2>
+                طعم‌هایی که
+                <span>دوستشون داری</span>
+            </h2>
+
+            <p>
+                از یک اسپرسوی پرانرژی تا یک نوشیدنی خنک و دوست‌داشتنی.
+            </p>
+
+        </div>
+
+
+        <div class="menu-grid">
+
+            <article class="menu-card reveal">
+
+                <div class="menu-image">
+                    <img src="image/espresso.jpg" alt="اسپرسو">
+                    <span class="menu-tag">محبوب</span>
+                </div>
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>اسپرسو</h3>
+                        <strong>۸۵ هزار تومان</strong>
+                    </div>
+
+                    <p>
+                        یک فنجان کوچک با طعمی عمیق و انرژی‌بخش.
+                    </p>
+
+                    <span class="menu-category">قهوه گرم</span>
+
+                </div>
+
+            </article>
+
+
+
+            <article class="menu-card reveal">
+
+                <div class="menu-image">
+                    <img src="image/latte.jpg" alt="کافه لاته">
+                </div>
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>کافه لاته</h3>
+                        <strong>۱۲۵ هزار تومان</strong>
+                    </div>
+
+                    <p>
+                        ترکیبی لطیف از اسپرسو و شیر بخار داده‌شده.
+                    </p>
+
+                    <span class="menu-category">قهوه گرم</span>
+
+                </div>
+
+            </article>
+
+
+
+            <article class="menu-card reveal">
+
+                <div class="menu-image">
+                    <img src="image/iced-coffee.jpg" alt="آیس کافی">
+                    <span class="menu-tag pink">پیشنهاد ما</span>
+                </div>
+
+                <div class="menu-info">
+
+                    <div class="menu-title">
+                        <h3>آیس کافی</h3>
+                        <strong>۱۳۵ هزار تومان</strong>
+                    </div>
+
+                    <p>
+                        قهوه خنک و دلچسب برای روزهای پرانرژی.
+                    </p>
+
+                    <span class="menu-category">نوشیدنی سرد</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <a href="#contact" class="menu-more">
+            برای سفارش و اطلاعات بیشتر
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+    </section>
+
+
+
+    <section class="about-section section" id="about">
+
+        <div class="about-image reveal">
+
+            <img src="image/about.jpg" alt="فضای داخلی کافه کپتل">
+
+            <div class="about-badge">
+
+                <i class="fa-solid fa-mug-hot"></i>
+
+                <strong>Made with love</strong>
+
+                <span>ساخته شده با عشق</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-content reveal">
+
+            <span class="eyebrow">داستان کپتل</span>
+
+            <h2>
+                اینجا فقط یک کافه نیست؛
+                <span>یک حس خوبه.</span>
+            </h2>
+
+            <p>
+                <li>
+                ما در CAPITAL CAFE باور داریم که بعضی از بهترین لحظه‌های زندگی
+                با یک فنجان قهوه شروع می‌شن.
+                </li>
+            </p>
+
+            <p>
+                <li>
+                CAPITAL CAFE جاییه برای مکث کردن، نفس کشیدن، گپ زدن با آدم‌های دوست‌داشتنی
+                و لذت بردن از طعم‌هایی که با دقت و عشق آماده می‌شن.
+                </li>
+            </p>
+
+            <a href="#gallery" class="primary-btn">
+                فضای کافه
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="gallery-section section" id="gallery">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow">لحظه‌های کپتل</span>
+
+            <h2>
+                نگاهی به دنیای
+                <span>ما</span>
+            </h2>
+
+            <p>
+                فضایی گرم، طعم‌هایی دوست‌داشتنی و لحظه‌هایی به‌یادموندنی.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <img
+                class="gallery-large reveal"
+                src="image/gallery1.jpg"
+                alt="دانه‌های قهوه">
+
+            <img
+                class="reveal"
+                src="image/gallery2.jpg"
+                alt="کیک شکلاتی">
+
+            <img
+                class="reveal"
+                src="image/gallery3.jpg"
+                alt="فنجان لاته">
+
+        </div>
+
+    </section>
+
+
+
+    <section class="contact-section section" id="contact">
+
+        <div class="contact-box reveal">
+
+            <div>
+
+                <span class="eyebrow">منتظر دیدارت هستیم</span>
+
+                <h2>
+                    قهوه‌ات رو با ما تجربه کن!
+                </h2>
+
+                <p>
+                    برای اطلاعات بیشتر یا ارتباط با CAPITAL
+                    از راه‌های زیر با ما در تماس باش.
+                </p>
+
+            </div>
+
+            <a href="mailto:hello@captlecafe.com" class="primary-btn">
+                ارتباط با ما
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+        </div>
+
+
+        <div class="contact-details">
+
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>تهران ,بلوار اندرزگو، خیابان سلیمی شمالی، کوچه نوری، پلاک ۲۲</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-clock"></i>
+                <span>ساعات کاری: ۹ صبح تا ۱۱ شب</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <span>rezaabdelpourr@gmail.com</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<footer class="footer">
+
+    <a href="#home" class="logo">
+
+        <span class="logo-icon">
+            <i class="fa-solid fa-mug-hot"></i>
+        </span>
+
+        <span>CAPITAL <b>CAFE</b></span>
+
+    </a>
+
+    <p>
+        ساخته شده با عشق و عطر قهوه 
+    </p>
+
+    <span>
+          Capital Cafe
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
